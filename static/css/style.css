@@ -1,0 +1,126 @@
+/* --- Styles Généraux --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e8f5e9; /* Vert très clair */
+    color: #333;
+    text-align: center;
+    padding: 50px 20px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h2 {
+    color: #2e7d32; /* Vert médical foncé */
+    margin-bottom: 20px;
+}
+
+/* --- Conteneurs (Formulaire et Résultat) --- */
+form, .result-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    max-width: 500px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* --- Éléments de Formulaire --- */
+input[type="file"] {
+    margin: 20px 0;
+    padding: 10px;
+    border: 1px dashed #2e7d32;
+    border-radius: 5px;
+    width: 100%;
+    cursor: pointer;
+    background-color: #f9fdf9;
+}
+
+button {
+    background-color: #2e7d32;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #1b5e20;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* --- Section Résultats --- */
+.image-wrapper {
+    margin-bottom: 20px;
+}
+
+.image-wrapper img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 4px solid #f0f0f0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.details {
+    margin: 20px 0;
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.label {
+    display: block;
+    font-weight: bold;
+    color: #d9534f; /* Rouge pour attirer l'attention sur le diagnostic */
+    font-size: 1.4rem;
+    margin-top: 5px;
+}
+
+.accuracy {
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+/* --- Liens et Séparateurs --- */
+hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 20px 0;
+}
+
+.btn-back {
+    display: inline-block;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+.btn-back:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* --- Adaptabilité Mobile --- */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+    }
+    form, .result-container {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résultat de l'analyse</title>
+    <!-- Lien mis à jour vers le dossier css -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container result-page">
+        <h2>Résultat de la prédiction</h2>
+
+        <div class="result-container">
+            <!-- Affichage de l'image analysée -->
+            <div class="image-wrapper">
+                <img src="{{ url_for('static', filename='uploads/' + filename) }}" alt="Radiographie analysée">
+            </div>
+
+            <div class="details">
+                <p>Classe prédite : <span class="label">{{ label }}</span></p>
+                <p>Précision : <span class="accuracy">{{ accuracy }}%</span></p>
+            </div>
+
+            <hr>
+            <a href="/" class="btn-back">Revenir à l'accueil</a>
+        </div>
+    </div>
+</body>
+</html>
